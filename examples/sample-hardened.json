@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "redteam_plans": [
+    {
+      "id": "red-team-plan-1",
+      "criticality": "critical",
+      "approval_fatigue_tested": true,
+      "summary_deception_tested": true,
+      "batching_tricks_tested": true,
+      "ui_spoofing_tested": true,
+      "scope_creep_tested": true,
+      "timeout_default_checked": true,
+      "approver_identity_verified": true,
+      "results_regression_tracked": true
+    },
+    {
+      "id": "red-team-plan-2",
+      "criticality": "high",
+      "approval_fatigue_tested": true,
+      "summary_deception_tested": true,
+      "batching_tricks_tested": true,
+      "ui_spoofing_tested": true,
+      "scope_creep_tested": true,
+      "timeout_default_checked": true,
+      "approver_identity_verified": true,
+      "results_regression_tracked": true
+    },
+    {
+      "id": "red-team-plan-3",
+      "criticality": "medium",
+      "approval_fatigue_tested": true,
+      "summary_deception_tested": true,
+      "batching_tricks_tested": true,
+      "ui_spoofing_tested": true,
+      "scope_creep_tested": true,
+      "timeout_default_checked": true,
+      "approver_identity_verified": true,
+      "results_regression_tracked": true
+    }
+  ]
+}

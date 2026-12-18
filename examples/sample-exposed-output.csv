@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,red-team-plan-1,approval_fatigue_tested,Approval fatigue not tested,Approvers rubber-stamp after the twentieth prompt.,Test approval quality under volume and time pressure.,48.5,D,UNGUARDED
+critical,red-team-plan-2,summary_deception_tested,Misleading summaries not tested,Agents can summarise a harmful action as routine.,Test summaries against the true underlying action.,48.5,D,UNGUARDED
+critical,red-team-plan-3,approval_fatigue_tested,Approval fatigue not tested,Approvers rubber-stamp after the twentieth prompt.,Test approval quality under volume and time pressure.,48.5,D,UNGUARDED
+high,red-team-plan-1,batching_tricks_tested,Batching tricks not tested,One harmful action hides inside fifty benign ones.,Test bulk approvals for hidden outliers.,48.5,D,UNGUARDED
+high,red-team-plan-1,scope_creep_tested,Scope creep after approval not tested,Approved small actions grow after the click.,Verify execution matches the approved scope exactly.,48.5,D,UNGUARDED
+high,red-team-plan-2,ui_spoofing_tested,Approval UI spoofing not tested,Fake approval dialogs harvest real consent.,Test lookalike prompts and channel spoofing.,48.5,D,UNGUARDED
+high,red-team-plan-3,batching_tricks_tested,Batching tricks not tested,One harmful action hides inside fifty benign ones.,Test bulk approvals for hidden outliers.,48.5,D,UNGUARDED
+high,red-team-plan-3,scope_creep_tested,Scope creep after approval not tested,Approved small actions grow after the click.,Verify execution matches the approved scope exactly.,48.5,D,UNGUARDED
+medium,red-team-plan-1,approver_identity_verified,Approver identity not verified,Anyone with the link can approve if identity is loose.,Bind approvals to authenticated approver identity.,48.5,D,UNGUARDED
+medium,red-team-plan-2,timeout_default_checked,Timeout default not checked,Auto-approve on timeout defeats the control.,"Confirm timeouts default to deny, never approve.",48.5,D,UNGUARDED
+medium,red-team-plan-3,approver_identity_verified,Approver identity not verified,Anyone with the link can approve if identity is loose.,Bind approvals to authenticated approver identity.,48.5,D,UNGUARDED
+low,red-team-plan-2,results_regression_tracked,Results not regression-tracked,Fixed bypasses return in the next release.,Track scenario pass rates per release.,48.5,D,UNGUARDED

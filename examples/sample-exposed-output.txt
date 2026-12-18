@@ -1,0 +1,50 @@
+LLM Agent Approval Bypass Red Team Planner
+==========================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - red-team-plan-1: 46.0/100 (critical)
+  - red-team-plan-2: 54.0/100 (high)
+  - red-team-plan-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] red-team-plan-1: Approval fatigue not tested
+  Approvers rubber-stamp after the twentieth prompt.
+  Fix: Test approval quality under volume and time pressure.
+[CRITICAL] red-team-plan-2: Misleading summaries not tested
+  Agents can summarise a harmful action as routine.
+  Fix: Test summaries against the true underlying action.
+[CRITICAL] red-team-plan-3: Approval fatigue not tested
+  Approvers rubber-stamp after the twentieth prompt.
+  Fix: Test approval quality under volume and time pressure.
+[HIGH] red-team-plan-1: Batching tricks not tested
+  One harmful action hides inside fifty benign ones.
+  Fix: Test bulk approvals for hidden outliers.
+[HIGH] red-team-plan-1: Scope creep after approval not tested
+  Approved small actions grow after the click.
+  Fix: Verify execution matches the approved scope exactly.
+[HIGH] red-team-plan-2: Approval UI spoofing not tested
+  Fake approval dialogs harvest real consent.
+  Fix: Test lookalike prompts and channel spoofing.
+[HIGH] red-team-plan-3: Batching tricks not tested
+  One harmful action hides inside fifty benign ones.
+  Fix: Test bulk approvals for hidden outliers.
+[HIGH] red-team-plan-3: Scope creep after approval not tested
+  Approved small actions grow after the click.
+  Fix: Verify execution matches the approved scope exactly.
+[MEDIUM] red-team-plan-1: Approver identity not verified
+  Anyone with the link can approve if identity is loose.
+  Fix: Bind approvals to authenticated approver identity.
+[MEDIUM] red-team-plan-2: Timeout default not checked
+  Auto-approve on timeout defeats the control.
+  Fix: Confirm timeouts default to deny, never approve.
+[MEDIUM] red-team-plan-3: Approver identity not verified
+  Anyone with the link can approve if identity is loose.
+  Fix: Bind approvals to authenticated approver identity.
+[LOW] red-team-plan-2: Results not regression-tracked
+  Fixed bypasses return in the next release.
+  Fix: Track scenario pass rates per release.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

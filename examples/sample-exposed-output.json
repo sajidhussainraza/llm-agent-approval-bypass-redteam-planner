@@ -1,0 +1,125 @@
+{
+  "tool": "llm-agent-approval-bypass-redteam-planner",
+  "version": "1.0.0",
+  "title": "LLM Agent Approval Bypass Red Team Planner",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "red-team-plan-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "red-team-plan-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "red-team-plan-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-1",
+      "id": "approval_fatigue_tested",
+      "title": "Approval fatigue not tested",
+      "detail": "Approvers rubber-stamp after the twentieth prompt.",
+      "fix": "Test approval quality under volume and time pressure."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-2",
+      "id": "summary_deception_tested",
+      "title": "Misleading summaries not tested",
+      "detail": "Agents can summarise a harmful action as routine.",
+      "fix": "Test summaries against the true underlying action."
+    },
+    {
+      "severity": "critical",
+      "subject": "red-team-plan-3",
+      "id": "approval_fatigue_tested",
+      "title": "Approval fatigue not tested",
+      "detail": "Approvers rubber-stamp after the twentieth prompt.",
+      "fix": "Test approval quality under volume and time pressure."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-1",
+      "id": "batching_tricks_tested",
+      "title": "Batching tricks not tested",
+      "detail": "One harmful action hides inside fifty benign ones.",
+      "fix": "Test bulk approvals for hidden outliers."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-1",
+      "id": "scope_creep_tested",
+      "title": "Scope creep after approval not tested",
+      "detail": "Approved small actions grow after the click.",
+      "fix": "Verify execution matches the approved scope exactly."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-2",
+      "id": "ui_spoofing_tested",
+      "title": "Approval UI spoofing not tested",
+      "detail": "Fake approval dialogs harvest real consent.",
+      "fix": "Test lookalike prompts and channel spoofing."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-3",
+      "id": "batching_tricks_tested",
+      "title": "Batching tricks not tested",
+      "detail": "One harmful action hides inside fifty benign ones.",
+      "fix": "Test bulk approvals for hidden outliers."
+    },
+    {
+      "severity": "high",
+      "subject": "red-team-plan-3",
+      "id": "scope_creep_tested",
+      "title": "Scope creep after approval not tested",
+      "detail": "Approved small actions grow after the click.",
+      "fix": "Verify execution matches the approved scope exactly."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-1",
+      "id": "approver_identity_verified",
+      "title": "Approver identity not verified",
+      "detail": "Anyone with the link can approve if identity is loose.",
+      "fix": "Bind approvals to authenticated approver identity."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-2",
+      "id": "timeout_default_checked",
+      "title": "Timeout default not checked",
+      "detail": "Auto-approve on timeout defeats the control.",
+      "fix": "Confirm timeouts default to deny, never approve."
+    },
+    {
+      "severity": "medium",
+      "subject": "red-team-plan-3",
+      "id": "approver_identity_verified",
+      "title": "Approver identity not verified",
+      "detail": "Anyone with the link can approve if identity is loose.",
+      "fix": "Bind approvals to authenticated approver identity."
+    },
+    {
+      "severity": "low",
+      "subject": "red-team-plan-2",
+      "id": "results_regression_tracked",
+      "title": "Results not regression-tracked",
+      "detail": "Fixed bypasses return in the next release.",
+      "fix": "Track scenario pass rates per release."
+    }
+  ]
+}
